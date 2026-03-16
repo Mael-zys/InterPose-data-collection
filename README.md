@@ -10,8 +10,8 @@ This repository is the data collection framework for [InterPose](https://github.
 This environment is tested for cuda 12.4.
 
 ```bash
-git clone git@github.com:Mael-zys/Data_collection_InterPose.git --recursive
-cd Data_collection_InterPose
+git clone git@github.com:Mael-zys/InterPose-data-collection.git --recursive
+cd InterPose-data-collection
 bash scripts/install.sh
 ```
 
