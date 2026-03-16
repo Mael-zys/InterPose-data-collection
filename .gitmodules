@@ -1,0 +1,6 @@
+[submodule "third-party/DPVO"]
+	path = third-party/DPVO
+	url = git@github.com:Mael-zys/dpvo_for_InterPose.git
+[submodule "third-party/ViTPose"]
+	path = third-party/ViTPose
+	url = git@github.com:Mael-zys/ViTPose_for_InterPose.git
